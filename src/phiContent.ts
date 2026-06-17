@@ -19,6 +19,31 @@ export const PHI_NAV_LINKS = [
   { id: 'portfolio', label: 'Trabajos' }
 ] as const
 
+/** Logos de clientes (public/fotopi) — franja marquee */
+export const PHI_CLIENT_LOGOS = [
+  'fotopi/LOGO-01_Mesa-de-trabajo-1-300x136.webp',
+  'fotopi/LOGO-02_Mesa-de-trabajo-1-300x115.webp',
+  'fotopi/LOGO-03_Mesa-de-trabajo-1-300x115.webp',
+  'fotopi/LOGO-04_Mesa-de-trabajo-1-300x115.webp',
+  'fotopi/LOGO-05_Mesa-de-trabajo-1-300x115.webp',
+  'fotopi/LOGO-06_Mesa-de-trabajo-1-300x115.webp',
+  'fotopi/LOGO-07_Mesa-de-trabajo-1-300x115.webp',
+  'fotopi/LOGO-08_Mesa-de-trabajo-1-300x115.webp',
+  'fotopi/LOGO-10_Mesa-de-trabajo-1-300x115.webp',
+  'fotopi/LOGO-11_Mesa-de-trabajo-1-300x115.webp',
+  'fotopi/LOGO-13_Mesa-de-trabajo-1-300x115.webp',
+  'fotopi/LOGO-14_Mesa-de-trabajo-1-300x115.webp',
+  'fotopi/LOGO-15_Mesa-de-trabajo-1-300x115.webp',
+  'fotopi/LOGO-16_Mesa-de-trabajo-1-300x115.webp',
+  'fotopi/LOGO-17_Mesa-de-trabajo-1-300x115.webp',
+  'fotopi/LOGO-18_Mesa-de-trabajo-1-300x115.webp',
+  'fotopi/LOGO-19_Mesa-de-trabajo-1-300x115.webp',
+  'fotopi/LOGO-20_Mesa-de-trabajo-1-300x92.webp',
+  'fotopi/LOGO-21_Mesa-de-trabajo-1-300x115.webp',
+  'fotopi/LOGO-22_Mesa-de-trabajo-1.webp',
+  'fotopi/LOGO-23_Mesa-de-trabajo-1.webp'
+] as const
+
 export const PHI_SERVICES = [
   {
     title: 'Diseño gráfico',
