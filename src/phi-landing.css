@@ -265,108 +265,33 @@
 /* ── Marquee (marcas cliente) ── */
 .phi-marquee-outer {
   overflow: hidden;
-  margin: 56px 0 64px;
-  padding: 8px 0;
+  margin: 48px 0;
+  padding: 36px 0;
+  background: #0b0b0b;
 }
 
 .phi-marquee-track {
   position: relative;
   overflow: hidden;
-  padding: 20px 0 28px;
+  padding: 18px 0;
   transform: rotate(-3deg);
-  width: 118vw;
-  margin-left: -9vw;
-  border-block: 4px solid var(--phi-black);
-  box-shadow:
-    0 20px 50px rgba(0, 0, 0, 0.35),
-    inset 0 1px 0 rgba(255, 255, 255, 0.06);
-}
-
-.phi-marquee-track-bg {
-  position: absolute;
-  inset: 0;
-  background:
-    linear-gradient(
-      105deg,
-      #050508 0%,
-      #1a0e22 22%,
-      #0d0812 45%,
-      #0a1228 68%,
-      #140a08 85%,
-      #050508 100%
-    );
-  pointer-events: none;
-}
-
-.phi-marquee-track-bg::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background: repeating-linear-gradient(
-    -42deg,
-    transparent,
-    transparent 14px,
-    rgba(255, 255, 255, 0.025) 14px,
-    rgba(255, 255, 255, 0.025) 28px
-  );
-  opacity: 0.9;
-}
-
-.phi-marquee-track-edge {
-  position: absolute;
-  left: 0;
-  right: 0;
-  height: 4px;
-  pointer-events: none;
-  z-index: 2;
-}
-
-.phi-marquee-track-edge--top {
-  top: 0;
-  background: linear-gradient(90deg, var(--phi-purple), var(--phi-pink), var(--phi-blue));
-}
-
-.phi-marquee-track-edge--bottom {
-  bottom: 0;
-  background: linear-gradient(90deg, var(--phi-blue), #ffc224, var(--phi-purple));
-}
-
-.phi-marquee-eyebrow {
-  position: relative;
-  z-index: 1;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 10px;
-  margin: 0 0 14px;
-  font-size: 11px;
-  font-weight: 800;
-  letter-spacing: 0.2em;
-  text-transform: uppercase;
-  color: rgba(255, 255, 255, 0.55);
-}
-
-.phi-marquee-eyebrow-dot {
-  width: 8px;
-  height: 8px;
-  border-radius: 999px;
-  background: var(--phi-purple);
-  box-shadow: 0 0 12px rgba(168, 85, 247, 0.8);
+  width: 110vw;
+  margin-left: -5vw;
+  background: #0b0b0b;
+  border-block: 3px solid #000;
 }
 
 .phi-marquee-viewport {
   position: relative;
-  z-index: 1;
   overflow: hidden;
-  mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
 }
 
 .phi-marquee-inner {
   display: flex;
   align-items: center;
-  gap: 20px;
+  gap: 28px;
   width: max-content;
-  padding: 4px 0;
+  padding: 0;
   animation: phi-marquee 55s linear infinite;
 }
 
@@ -378,31 +303,19 @@
   flex-shrink: 0;
   display: grid;
   place-items: center;
-  min-width: 148px;
-  height: 72px;
-  padding: 10px 18px;
-  border-radius: 14px;
-  background: rgba(0, 0, 0, 0.55);
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.06),
-    0 8px 20px rgba(0, 0, 0, 0.35);
-  transition: transform 0.2s ease, border-color 0.2s ease;
-}
-
-.phi-marquee-logo-wrap:hover {
-  transform: translateY(-2px) scale(1.02);
-  border-color: rgba(168, 85, 247, 0.45);
+  padding: 0;
+  background: transparent;
+  border: none;
+  box-shadow: none;
 }
 
 .phi-marquee-logo {
   display: block;
-  max-height: 44px;
-  max-width: 120px;
+  max-height: 52px;
+  max-width: 140px;
   width: auto;
   height: auto;
   object-fit: contain;
-  opacity: 0.95;
 }
 
 @keyframes phi-marquee {

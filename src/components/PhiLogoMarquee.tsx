@@ -9,15 +9,8 @@ export default function PhiLogoMarquee() {
   const sequence = [...PHI_CLIENT_LOGOS, ...PHI_CLIENT_LOGOS]
 
   return (
-    <section className="phi-marquee-outer" aria-label="Marcas que trabajan con Plot Center">
+    <section className="phi-marquee-outer" aria-label="Logos de clientes">
       <div className="phi-marquee-track">
-        <div className="phi-marquee-track-bg" aria-hidden />
-        <div className="phi-marquee-track-edge phi-marquee-track-edge--top" aria-hidden />
-        <div className="phi-marquee-track-edge phi-marquee-track-edge--bottom" aria-hidden />
-        <p className="phi-marquee-eyebrow">
-          <span className="phi-marquee-eyebrow-dot" aria-hidden />
-          Marcas Plot Center
-        </p>
         <div className="phi-marquee-viewport">
           <div className="phi-marquee-inner">
             {sequence.map((src, index) => (
