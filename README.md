@@ -2,6 +2,8 @@
 
 Landing y web pública para diseñadores externos de Plot Center.
 
+**Producción:** [https://phi-omega-one.vercel.app/](https://phi-omega-one.vercel.app/)
+
 Basada en la plantilla [Paperfolio](https://v0-paperfolio.vercel.app) (neo-brutalista), adaptada para la red **Plot Design**.
 
 ## Desarrollo
