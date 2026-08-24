@@ -34,9 +34,9 @@ export default function PhiAbout() {
             ))}
           </ul>
 
-          <a href={plotLabPath('/operario-externo/diseno')} className="phi-btn phi-btn--dark phi-btn--lg">
+          <a href={plotLabPath('/operario-externo/login')} className="phi-btn phi-btn--dark phi-btn--lg">
             <User size={20} aria-hidden />
-            Ir al panel diseñador
+            Ingresar al panel diseñador
           </a>
         </div>
       </div>

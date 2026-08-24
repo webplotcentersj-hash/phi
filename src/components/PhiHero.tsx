@@ -24,7 +24,7 @@ export default function PhiHero() {
               <UserPlus size={20} aria-hidden />
               Postularme
             </a>
-            <a href={plotLabPath('/login')} className="phi-btn phi-btn--outline phi-btn--lg">
+            <a href={plotLabPath('/operario-externo/login')} className="phi-btn phi-btn--outline phi-btn--lg">
               <FolderOpen size={20} aria-hidden />
               Ingresar al panel
             </a>

@@ -52,10 +52,10 @@ export default function PhiFooter() {
                 <a href={plotLabPath('/postulacion-operarios')}>Postulación operarios</a>
               </li>
               <li>
-                <a href={plotLabPath('/login')}>Ingreso staff / diseñador</a>
+                <a href={plotLabPath('/operario-externo/login')}>Ingreso diseñador externo</a>
               </li>
               <li>
-                <a href={plotLabPath('/operario-externo/diseno')}>Panel diseñador externo</a>
+                <a href={plotLabPath('/operario-externo/diseno')}>Panel diseñador (requiere sesión)</a>
               </li>
             </ul>
           </div>

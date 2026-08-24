@@ -19,7 +19,7 @@ export default function PhiNavigation() {
         </div>
 
         <a
-          href={plotLabPath('/login')}
+          href={plotLabPath('/operario-externo/login')}
           className="phi-btn phi-btn--dark phi-btn--icon"
           title="Ingresar"
         >
